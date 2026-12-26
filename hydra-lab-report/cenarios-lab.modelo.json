@@ -1,0 +1,10 @@
+{
+  "_nota": "MODELO A PREENCHER. Copiar para cenarios-lab.json e substituir cada PREENCHER pela hora de início e de fim mostradas pelo Hydra ('starting at' / 'finished at') em cada ensaio, no formato 2026-12-26T13:30:25+00:00 (confirmar o fuso com o comando date na VM). Enquanto houver PREENCHER, a ferramenta recusa o ficheiro.",
+  "scenarios": [
+    {"id": "C1",  "start": "PREENCHER", "end": "PREENCHER", "description": "DVWA Low"},
+    {"id": "C2",  "start": "PREENCHER", "end": "PREENCHER", "description": "DVWA Medium"},
+    {"id": "C3",  "start": "PREENCHER", "end": "PREENCHER", "description": "DVWA High"},
+    {"id": "C4a", "start": "PREENCHER", "end": "PREENCHER", "description": "SSH sem fail2ban"},
+    {"id": "C4b", "start": "PREENCHER", "end": "PREENCHER", "description": "SSH com fail2ban"}
+  ]
+}

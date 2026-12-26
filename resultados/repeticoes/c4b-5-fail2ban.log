@@ -1,0 +1,23 @@
+2026-12-26 18:28:24,093 fail2ban.server         [19]: INFO    --------------------------------------------------
+2026-12-26 18:28:24,093 fail2ban.server         [19]: INFO    Starting Fail2ban v1.0.2
+2026-12-26 18:28:24,093 fail2ban.server         [19]: INFO    Daemon started
+2026-12-26 18:28:24,093 fail2ban.observer       [19]: INFO    Observer start...
+2026-12-26 18:28:24,126 fail2ban.database       [19]: INFO    Connected to fail2ban persistent database '/var/lib/fail2ban/fail2ban.sqlite3'
+2026-12-26 18:28:24,130 fail2ban.database       [19]: WARNING New database created. Version '4'
+2026-12-26 18:28:24,131 fail2ban.jail           [19]: INFO    Creating new jail 'sshd'
+2026-12-26 18:28:24,174 fail2ban.jail           [19]: INFO    Jail 'sshd' uses poller {}
+2026-12-26 18:28:24,174 fail2ban.jail           [19]: INFO    Initiated 'polling' backend
+2026-12-26 18:28:24,175 fail2ban.filter         [19]: INFO      maxLines: 1
+2026-12-26 18:28:24,180 fail2ban.filter         [19]: INFO      maxRetry: 5
+2026-12-26 18:28:24,180 fail2ban.filter         [19]: INFO      findtime: 600
+2026-12-26 18:28:24,180 fail2ban.actions        [19]: INFO      banTime: 600
+2026-12-26 18:28:24,180 fail2ban.filter         [19]: INFO      encoding: UTF-8
+2026-12-26 18:28:24,180 fail2ban.filter         [19]: INFO    Added logfile: '/var/log/auth.log' (pos = 0, hash = 1259bf27ac84f0acab35b275b3f29f48c49c955b)
+2026-12-26 18:28:24,187 fail2ban.jail           [19]: INFO    Jail 'sshd' started
+2026-12-26 18:28:34,026 fail2ban.filter         [19]: INFO    [sshd] Found 172.30.0.1 - 2026-12-26 18:28:33
+2026-12-26 18:28:36,631 fail2ban.filter         [19]: INFO    [sshd] Found 172.30.0.1 - 2026-12-26 18:28:36
+2026-12-26 18:28:39,835 fail2ban.filter         [19]: INFO    [sshd] Found 172.30.0.1 - 2026-12-26 18:28:39
+2026-12-26 18:28:43,841 fail2ban.filter         [19]: INFO    [sshd] Found 172.30.0.1 - 2026-12-26 18:28:43
+2026-12-26 18:28:45,847 fail2ban.filter         [19]: INFO    [sshd] Found 172.30.0.1 - 2026-12-26 18:28:45
+2026-12-26 18:28:46,207 fail2ban.actions        [19]: NOTICE  [sshd] Ban 172.30.0.1
+2026-12-26 18:28:47,849 fail2ban.filter         [19]: INFO    [sshd] Found 172.30.0.1 - 2026-12-26 18:28:47

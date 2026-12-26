@@ -1,0 +1,24 @@
+2026-12-26T18:27:31.230556+00:00 c8d1a4031ef2 sshd[12]: Server listening on 0.0.0.0 port 22.
+2026-12-26T18:27:31.231879+00:00 c8d1a4031ef2 sshd[12]: Server listening on :: port 22.
+2026-12-26T18:27:39.347362+00:00 c8d1a4031ef2 sshd[24]: Received disconnect from 172.30.0.1 port 49906:11: Bye Bye [preauth]
+2026-12-26T18:27:39.347371+00:00 c8d1a4031ef2 sshd[24]: Disconnected from authenticating user ana 172.30.0.1 port 49906 [preauth]
+2026-12-26T18:27:39.643603+00:00 c8d1a4031ef2 sshd[26]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.30.0.1  user=ana
+2026-12-26T18:27:42.256448+00:00 c8d1a4031ef2 sshd[26]: Failed password for ana from 172.30.0.1 port 49914 ssh2
+2026-12-26T18:27:43.328664+00:00 c8d1a4031ef2 sshd[26]: Received disconnect from 172.30.0.1 port 49914:11: Bye Bye [preauth]
+2026-12-26T18:27:43.328702+00:00 c8d1a4031ef2 sshd[26]: Disconnected from authenticating user ana 172.30.0.1 port 49914 [preauth]
+2026-12-26T18:27:43.422066+00:00 c8d1a4031ef2 sshd[28]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.30.0.1  user=bruno
+2026-12-26T18:27:45.582976+00:00 c8d1a4031ef2 sshd[28]: Failed password for bruno from 172.30.0.1 port 49928 ssh2
+2026-12-26T18:27:46.577292+00:00 c8d1a4031ef2 sshd[28]: Received disconnect from 172.30.0.1 port 49928:11: Bye Bye [preauth]
+2026-12-26T18:27:46.577423+00:00 c8d1a4031ef2 sshd[28]: Disconnected from authenticating user bruno 172.30.0.1 port 49928 [preauth]
+2026-12-26T18:27:46.662556+00:00 c8d1a4031ef2 sshd[30]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.30.0.1  user=carla
+2026-12-26T18:27:49.234934+00:00 c8d1a4031ef2 sshd[30]: Failed password for carla from 172.30.0.1 port 49934 ssh2
+2026-12-26T18:27:50.255086+00:00 c8d1a4031ef2 sshd[30]: Received disconnect from 172.30.0.1 port 49934:11: Bye Bye [preauth]
+2026-12-26T18:27:50.255103+00:00 c8d1a4031ef2 sshd[30]: Disconnected from authenticating user carla 172.30.0.1 port 49934 [preauth]
+2026-12-26T18:27:50.334351+00:00 c8d1a4031ef2 sshd[32]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.30.0.1  user=diogo
+2026-12-26T18:27:52.791036+00:00 c8d1a4031ef2 sshd[32]: Failed password for diogo from 172.30.0.1 port 60590 ssh2
+2026-12-26T18:27:54.319650+00:00 c8d1a4031ef2 sshd[32]: Received disconnect from 172.30.0.1 port 60590:11: Bye Bye [preauth]
+2026-12-26T18:27:54.319659+00:00 c8d1a4031ef2 sshd[32]: Disconnected from authenticating user diogo 172.30.0.1 port 60590 [preauth]
+2026-12-26T18:27:54.375753+00:00 c8d1a4031ef2 sshd[34]: Invalid user admin from 172.30.0.1 port 60592
+2026-12-26T18:27:54.377988+00:00 c8d1a4031ef2 sshd[34]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-26T18:27:54.378547+00:00 c8d1a4031ef2 sshd[34]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.30.0.1 
+2026-12-26T18:27:56.047852+00:00 c8d1a4031ef2 sshd[34]: Failed password for invalid user admin from 172.30.0.1 port 60592 ssh2

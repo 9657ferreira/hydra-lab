@@ -1,0 +1,24 @@
+2026-12-26T18:25:48.868196+00:00 ef25eb1f0d2b sshd[12]: Server listening on 0.0.0.0 port 22.
+2026-12-26T18:25:48.868384+00:00 ef25eb1f0d2b sshd[12]: Server listening on :: port 22.
+2026-12-26T18:25:57.000259+00:00 ef25eb1f0d2b sshd[24]: Received disconnect from 172.30.0.1 port 56184:11: Bye Bye [preauth]
+2026-12-26T18:25:57.000269+00:00 ef25eb1f0d2b sshd[24]: Disconnected from authenticating user ana 172.30.0.1 port 56184 [preauth]
+2026-12-26T18:25:57.338410+00:00 ef25eb1f0d2b sshd[26]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.30.0.1  user=ana
+2026-12-26T18:25:59.614700+00:00 ef25eb1f0d2b sshd[26]: Failed password for ana from 172.30.0.1 port 56188 ssh2
+2026-12-26T18:26:01.025017+00:00 ef25eb1f0d2b sshd[26]: Received disconnect from 172.30.0.1 port 56188:11: Bye Bye [preauth]
+2026-12-26T18:26:01.025056+00:00 ef25eb1f0d2b sshd[26]: Disconnected from authenticating user ana 172.30.0.1 port 56188 [preauth]
+2026-12-26T18:26:01.107613+00:00 ef25eb1f0d2b sshd[28]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.30.0.1  user=bruno
+2026-12-26T18:26:02.932231+00:00 ef25eb1f0d2b sshd[28]: Failed password for bruno from 172.30.0.1 port 37118 ssh2
+2026-12-26T18:26:04.264677+00:00 ef25eb1f0d2b sshd[28]: Received disconnect from 172.30.0.1 port 37118:11: Bye Bye [preauth]
+2026-12-26T18:26:04.264716+00:00 ef25eb1f0d2b sshd[28]: Disconnected from authenticating user bruno 172.30.0.1 port 37118 [preauth]
+2026-12-26T18:26:04.354939+00:00 ef25eb1f0d2b sshd[30]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.30.0.1  user=carla
+2026-12-26T18:26:06.590478+00:00 ef25eb1f0d2b sshd[30]: Failed password for carla from 172.30.0.1 port 37124 ssh2
+2026-12-26T18:26:07.942691+00:00 ef25eb1f0d2b sshd[30]: Received disconnect from 172.30.0.1 port 37124:11: Bye Bye [preauth]
+2026-12-26T18:26:07.942730+00:00 ef25eb1f0d2b sshd[30]: Disconnected from authenticating user carla 172.30.0.1 port 37124 [preauth]
+2026-12-26T18:26:08.024119+00:00 ef25eb1f0d2b sshd[32]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.30.0.1  user=diogo
+2026-12-26T18:26:10.005377+00:00 ef25eb1f0d2b sshd[32]: Failed password for diogo from 172.30.0.1 port 37128 ssh2
+2026-12-26T18:26:12.010036+00:00 ef25eb1f0d2b sshd[32]: Received disconnect from 172.30.0.1 port 37128:11: Bye Bye [preauth]
+2026-12-26T18:26:12.010119+00:00 ef25eb1f0d2b sshd[32]: Disconnected from authenticating user diogo 172.30.0.1 port 37128 [preauth]
+2026-12-26T18:26:12.072197+00:00 ef25eb1f0d2b sshd[34]: Invalid user admin from 172.30.0.1 port 57030
+2026-12-26T18:26:12.074674+00:00 ef25eb1f0d2b sshd[34]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-26T18:26:12.074691+00:00 ef25eb1f0d2b sshd[34]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.30.0.1 
+2026-12-26T18:26:14.074310+00:00 ef25eb1f0d2b sshd[34]: Failed password for invalid user admin from 172.30.0.1 port 57030 ssh2

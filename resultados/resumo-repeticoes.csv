@@ -1,0 +1,6 @@
+cenario,n,media_s,dp_s,mediana_s,min_s,max_s,tentativas,resultado
+C1,5,4.280,0.034,4.268,4.256,4.341,78,admin/password (5/5)
+C2,5,159.803,10.417,152.765,151.377,173.375,78,admin/password (5/5)
+C3,5,0.579,0.019,0.573,0.566,0.613,4,falso positivo (5/5): 12345678 x2; 123456789 x1; qwerty x2
+C4a,5,81.682,4.920,81.029,75.715,88.382,27,carla/Mudar123 (5/5)
+C4b,5,31.941,1.576,31.669,30.316,33.607,6,ensaio incompleto (5/5)

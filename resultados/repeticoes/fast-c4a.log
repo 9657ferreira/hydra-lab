@@ -1,0 +1,8 @@
+12/26/2026-18:15:44.519035  [**] [1:9000003:2] LAB Possivel brute force SSH (>=10 ligacoes/60s) [**] [Classification: Attempted User Privilege Gain] [Priority: 1] {TCP} 172.30.0.1:53834 -> 172.30.0.11:22
+12/26/2026-18:17:05.679014  [**] [1:9000003:2] LAB Possivel brute force SSH (>=10 ligacoes/60s) [**] [Classification: Attempted User Privilege Gain] [Priority: 1] {TCP} 172.30.0.1:48190 -> 172.30.0.11:22
+12/26/2026-18:17:47.752338  [**] [1:9000003:2] LAB Possivel brute force SSH (>=10 ligacoes/60s) [**] [Classification: Attempted User Privilege Gain] [Priority: 1] {TCP} 172.30.0.1:46786 -> 172.30.0.11:22
+12/26/2026-18:18:53.119718  [**] [1:9000003:2] LAB Possivel brute force SSH (>=10 ligacoes/60s) [**] [Classification: Attempted User Privilege Gain] [Priority: 1] {TCP} 172.30.0.1:34238 -> 172.30.0.11:22
+12/26/2026-18:20:11.027575  [**] [1:9000003:2] LAB Possivel brute force SSH (>=10 ligacoes/60s) [**] [Classification: Attempted User Privilege Gain] [Priority: 1] {TCP} 172.30.0.1:43676 -> 172.30.0.11:22
+12/26/2026-18:20:58.421433  [**] [1:9000003:2] LAB Possivel brute force SSH (>=10 ligacoes/60s) [**] [Classification: Attempted User Privilege Gain] [Priority: 1] {TCP} 172.30.0.1:45050 -> 172.30.0.11:22
+12/26/2026-18:22:09.764250  [**] [1:9000003:2] LAB Possivel brute force SSH (>=10 ligacoes/60s) [**] [Classification: Attempted User Privilege Gain] [Priority: 1] {TCP} 172.30.0.1:51776 -> 172.30.0.11:22
+12/26/2026-18:22:57.031911  [**] [1:9000003:2] LAB Possivel brute force SSH (>=10 ligacoes/60s) [**] [Classification: Attempted User Privilege Gain] [Priority: 1] {TCP} 172.30.0.1:54834 -> 172.30.0.11:22

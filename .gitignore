@@ -1,2 +1,8 @@
 # Ficheiro de retoma que o Hydra grava quando um ataque não termina
 hydra.restore
+
+# Hydra Lab Report: registos reais e saídas locais
+hydra-lab-report/dados/
+hydra-lab-report/saida-*/
+hydra-lab-report/cenarios-lab.json
+__pycache__/

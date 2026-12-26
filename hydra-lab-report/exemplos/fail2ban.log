@@ -1,0 +1,4 @@
+2030-01-01 10:05:03,100 fail2ban.filter         [1]: INFO    [sshd] Found 198.51.100.9 - 2030-01-01 10:05:03
+2030-01-01 10:05:16,200 fail2ban.actions        [1]: NOTICE  [sshd] Ban 198.51.100.9
+2030-01-01 10:15:16,200 fail2ban.actions        [1]: NOTICE  [sshd] Unban 198.51.100.9
+2030-01-01 10:00:00,000 fail2ban.server         [1]: INFO    Starting Fail2ban v1.0

@@ -5,7 +5,7 @@
 # Paragem:     docker compose down
 # fail2ban:    FAIL2BAN=1 docker compose up -d --force-recreate ssh
 #
-# Todos os alvos são Dockers locais. A rede "lab" é uma bridge
+# Todos os alvos são contentores Docker locais, publicados só em 127.0.0.1. A rede "lab" é uma bridge
 # com nome fixo (br-lab), para o tcpdump e o Suricata a poderem escutar.
 
 name: hydra-lab
@@ -15,7 +15,7 @@ services:
     image: vulnerables/web-dvwa
     container_name: dvwa
     ports:
-      - "80:80"            # http://localhost
+      - "127.0.0.1:80:80"            # só na VM: http://localhost
     networks:
       lab:
         ipv4_address: 172.30.0.10
@@ -28,7 +28,7 @@ services:
     environment:
       FAIL2BAN: "${FAIL2BAN:-0}"   # 0 = sem defesa, 1 = fail2ban ativo
     ports:
-      - "2222:22"          # ssh -p 2222 utilizador@127.0.0.1
+      - "127.0.0.1:2222:22"          # só na VM: ssh -p 2222 utilizador@127.0.0.1
     networks:
       lab:
         ipv4_address: 172.30.0.11

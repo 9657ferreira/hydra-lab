@@ -1,0 +1,7 @@
+﻿cenario,protecao,resultado,tentativas,tempo_s,execucao,evidencia
+C1,DVWA Low (nenhuma),credencial identificada e confirmada,78,4.371,1,E10
+C1,DVWA Low (nenhuma),credencial identificada (com Suricata ativo),78,4.309,2,E27
+C2,DVWA Medium (sleep(2) por falha),credencial identificada e confirmada,77,151.550,1,E13
+C3,DVWA High (token anti-CSRF),falso positivo (12345678),4,0.614,1,E14
+C4a,SSH sem fail2ban,carla/Mudar123 na tentativa 9,30,148.808,1,E24-E25
+C4b,SSH com fail2ban,ensaio incompleto: bloqueio apos 6 tentativas,6,31.677,1,E26

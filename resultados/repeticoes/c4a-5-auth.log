@@ -1,0 +1,122 @@
+2026-12-26T18:21:46.522173+00:00 029812c46ce9 sshd[12]: Server listening on 0.0.0.0 port 22.
+2026-12-26T18:21:46.522303+00:00 029812c46ce9 sshd[12]: Server listening on :: port 22.
+2026-12-26T18:21:51.652625+00:00 029812c46ce9 sshd[14]: Received disconnect from 172.30.0.1 port 37996:11: Bye Bye [preauth]
+2026-12-26T18:21:51.652637+00:00 029812c46ce9 sshd[14]: Disconnected from authenticating user ana 172.30.0.1 port 37996 [preauth]
+2026-12-26T18:21:51.953002+00:00 029812c46ce9 sshd[16]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.30.0.1  user=ana
+2026-12-26T18:21:54.124615+00:00 029812c46ce9 sshd[16]: Failed password for ana from 172.30.0.1 port 38002 ssh2
+2026-12-26T18:21:55.631245+00:00 029812c46ce9 sshd[16]: Received disconnect from 172.30.0.1 port 38002:11: Bye Bye [preauth]
+2026-12-26T18:21:55.631329+00:00 029812c46ce9 sshd[16]: Disconnected from authenticating user ana 172.30.0.1 port 38002 [preauth]
+2026-12-26T18:21:55.720316+00:00 029812c46ce9 sshd[18]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.30.0.1  user=bruno
+2026-12-26T18:21:57.108584+00:00 029812c46ce9 sshd[18]: Failed password for bruno from 172.30.0.1 port 38018 ssh2
+2026-12-26T18:21:57.288089+00:00 029812c46ce9 sshd[18]: Received disconnect from 172.30.0.1 port 38018:11: Bye Bye [preauth]
+2026-12-26T18:21:57.288123+00:00 029812c46ce9 sshd[18]: Disconnected from authenticating user bruno 172.30.0.1 port 38018 [preauth]
+2026-12-26T18:21:57.374645+00:00 029812c46ce9 sshd[20]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.30.0.1  user=carla
+2026-12-26T18:21:59.370219+00:00 029812c46ce9 sshd[20]: Failed password for carla from 172.30.0.1 port 38032 ssh2
+2026-12-26T18:22:00.965107+00:00 029812c46ce9 sshd[20]: Received disconnect from 172.30.0.1 port 38032:11: Bye Bye [preauth]
+2026-12-26T18:22:00.965119+00:00 029812c46ce9 sshd[20]: Disconnected from authenticating user carla 172.30.0.1 port 38032 [preauth]
+2026-12-26T18:22:01.051774+00:00 029812c46ce9 sshd[22]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.30.0.1  user=diogo
+2026-12-26T18:22:03.265020+00:00 029812c46ce9 sshd[22]: Failed password for diogo from 172.30.0.1 port 44666 ssh2
+2026-12-26T18:22:05.034292+00:00 029812c46ce9 sshd[22]: Received disconnect from 172.30.0.1 port 44666:11: Bye Bye [preauth]
+2026-12-26T18:22:05.034587+00:00 029812c46ce9 sshd[22]: Disconnected from authenticating user diogo 172.30.0.1 port 44666 [preauth]
+2026-12-26T18:22:05.090352+00:00 029812c46ce9 sshd[24]: Invalid user admin from 172.30.0.1 port 44674
+2026-12-26T18:22:05.092827+00:00 029812c46ce9 sshd[24]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-26T18:22:05.092855+00:00 029812c46ce9 sshd[24]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.30.0.1 
+2026-12-26T18:22:07.183380+00:00 029812c46ce9 sshd[24]: Failed password for invalid user admin from 172.30.0.1 port 44674 ssh2
+2026-12-26T18:22:07.938473+00:00 029812c46ce9 sshd[24]: Received disconnect from 172.30.0.1 port 44674:11: Bye Bye [preauth]
+2026-12-26T18:22:07.938488+00:00 029812c46ce9 sshd[24]: Disconnected from invalid user admin 172.30.0.1 port 44674 [preauth]
+2026-12-26T18:22:08.000218+00:00 029812c46ce9 sshd[26]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.30.0.1  user=root
+2026-12-26T18:22:09.367396+00:00 029812c46ce9 sshd[26]: Failed password for root from 172.30.0.1 port 44676 ssh2
+2026-12-26T18:22:09.764421+00:00 029812c46ce9 sshd[26]: Received disconnect from 172.30.0.1 port 44676:11: Bye Bye [preauth]
+2026-12-26T18:22:09.764433+00:00 029812c46ce9 sshd[26]: Disconnected from authenticating user root 172.30.0.1 port 44676 [preauth]
+2026-12-26T18:22:09.852561+00:00 029812c46ce9 sshd[28]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.30.0.1  user=ana
+2026-12-26T18:22:11.827464+00:00 029812c46ce9 sshd[28]: Failed password for ana from 172.30.0.1 port 51776 ssh2
+2026-12-26T18:22:13.525343+00:00 029812c46ce9 sshd[28]: Received disconnect from 172.30.0.1 port 51776:11: Bye Bye [preauth]
+2026-12-26T18:22:13.525357+00:00 029812c46ce9 sshd[28]: Disconnected from authenticating user ana 172.30.0.1 port 51776 [preauth]
+2026-12-26T18:22:13.609276+00:00 029812c46ce9 sshd[30]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.30.0.1  user=bruno
+2026-12-26T18:22:15.799362+00:00 029812c46ce9 sshd[30]: Failed password for bruno from 172.30.0.1 port 51780 ssh2
+2026-12-26T18:22:16.766258+00:00 029812c46ce9 sshd[30]: Received disconnect from 172.30.0.1 port 51780:11: Bye Bye [preauth]
+2026-12-26T18:22:16.766270+00:00 029812c46ce9 sshd[30]: Disconnected from authenticating user bruno 172.30.0.1 port 51780 [preauth]
+2026-12-26T18:22:16.881992+00:00 029812c46ce9 sshd[32]: Accepted password for carla from 172.30.0.1 port 51782 ssh2
+2026-12-26T18:22:16.884054+00:00 029812c46ce9 sshd[32]: pam_unix(sshd:session): session opened for user carla(uid=1003) by carla(uid=0)
+2026-12-26T18:22:16.911696+00:00 029812c46ce9 sshd[45]: Received disconnect from 172.30.0.1 port 51782:11: Bye Bye
+2026-12-26T18:22:16.911730+00:00 029812c46ce9 sshd[45]: Disconnected from user carla 172.30.0.1 port 51782
+2026-12-26T18:22:16.912362+00:00 029812c46ce9 sshd[32]: pam_unix(sshd:session): session closed for user carla
+2026-12-26T18:22:16.979385+00:00 029812c46ce9 sshd[40]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.30.0.1  user=diogo
+2026-12-26T18:22:19.581766+00:00 029812c46ce9 sshd[40]: Failed password for diogo from 172.30.0.1 port 51788 ssh2
+2026-12-26T18:22:20.964380+00:00 029812c46ce9 sshd[40]: Received disconnect from 172.30.0.1 port 51788:11: Bye Bye [preauth]
+2026-12-26T18:22:20.964424+00:00 029812c46ce9 sshd[40]: Disconnected from authenticating user diogo 172.30.0.1 port 51788 [preauth]
+2026-12-26T18:22:21.020838+00:00 029812c46ce9 sshd[46]: Invalid user admin from 172.30.0.1 port 38648
+2026-12-26T18:22:21.022957+00:00 029812c46ce9 sshd[46]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-26T18:22:21.023010+00:00 029812c46ce9 sshd[46]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.30.0.1 
+2026-12-26T18:22:22.978174+00:00 029812c46ce9 sshd[46]: Failed password for invalid user admin from 172.30.0.1 port 38648 ssh2
+2026-12-26T18:22:23.869471+00:00 029812c46ce9 sshd[46]: Received disconnect from 172.30.0.1 port 38648:11: Bye Bye [preauth]
+2026-12-26T18:22:23.869734+00:00 029812c46ce9 sshd[46]: Disconnected from invalid user admin 172.30.0.1 port 38648 [preauth]
+2026-12-26T18:22:23.931984+00:00 029812c46ce9 sshd[48]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.30.0.1  user=root
+2026-12-26T18:22:26.163511+00:00 029812c46ce9 sshd[48]: Failed password for root from 172.30.0.1 port 38652 ssh2
+2026-12-26T18:22:27.450124+00:00 029812c46ce9 sshd[48]: Received disconnect from 172.30.0.1 port 38652:11: Bye Bye [preauth]
+2026-12-26T18:22:27.450316+00:00 029812c46ce9 sshd[48]: Disconnected from authenticating user root 172.30.0.1 port 38652 [preauth]
+2026-12-26T18:22:27.539765+00:00 029812c46ce9 sshd[50]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.30.0.1  user=ana
+2026-12-26T18:22:29.650967+00:00 029812c46ce9 sshd[50]: Failed password for ana from 172.30.0.1 port 38660 ssh2
+2026-12-26T18:22:31.213854+00:00 029812c46ce9 sshd[50]: Received disconnect from 172.30.0.1 port 38660:11: Bye Bye [preauth]
+2026-12-26T18:22:31.213917+00:00 029812c46ce9 sshd[50]: Disconnected from authenticating user ana 172.30.0.1 port 38660 [preauth]
+2026-12-26T18:22:31.299627+00:00 029812c46ce9 sshd[52]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.30.0.1  user=bruno
+2026-12-26T18:22:33.294591+00:00 029812c46ce9 sshd[52]: Failed password for bruno from 172.30.0.1 port 55362 ssh2
+2026-12-26T18:22:34.456093+00:00 029812c46ce9 sshd[52]: Received disconnect from 172.30.0.1 port 55362:11: Bye Bye [preauth]
+2026-12-26T18:22:34.456177+00:00 029812c46ce9 sshd[52]: Disconnected from authenticating user bruno 172.30.0.1 port 55362 [preauth]
+2026-12-26T18:22:34.541161+00:00 029812c46ce9 sshd[54]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.30.0.1  user=diogo
+2026-12-26T18:22:36.948047+00:00 029812c46ce9 sshd[54]: Failed password for diogo from 172.30.0.1 port 55368 ssh2
+2026-12-26T18:22:38.523165+00:00 029812c46ce9 sshd[54]: Received disconnect from 172.30.0.1 port 55368:11: Bye Bye [preauth]
+2026-12-26T18:22:38.523468+00:00 029812c46ce9 sshd[54]: Disconnected from authenticating user diogo 172.30.0.1 port 55368 [preauth]
+2026-12-26T18:22:38.577875+00:00 029812c46ce9 sshd[56]: Invalid user admin from 172.30.0.1 port 45292
+2026-12-26T18:22:38.580568+00:00 029812c46ce9 sshd[56]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-26T18:22:38.580599+00:00 029812c46ce9 sshd[56]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.30.0.1 
+2026-12-26T18:22:40.535656+00:00 029812c46ce9 sshd[56]: Failed password for invalid user admin from 172.30.0.1 port 45292 ssh2
+2026-12-26T18:22:41.427325+00:00 029812c46ce9 sshd[56]: Received disconnect from 172.30.0.1 port 45292:11: Bye Bye [preauth]
+2026-12-26T18:22:41.427385+00:00 029812c46ce9 sshd[56]: Disconnected from invalid user admin 172.30.0.1 port 45292 [preauth]
+2026-12-26T18:22:41.483730+00:00 029812c46ce9 sshd[58]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.30.0.1  user=root
+2026-12-26T18:22:42.851402+00:00 029812c46ce9 sshd[58]: Failed password for root from 172.30.0.1 port 45296 ssh2
+2026-12-26T18:22:43.244336+00:00 029812c46ce9 sshd[58]: Received disconnect from 172.30.0.1 port 45296:11: Bye Bye [preauth]
+2026-12-26T18:22:43.244349+00:00 029812c46ce9 sshd[58]: Disconnected from authenticating user root 172.30.0.1 port 45296 [preauth]
+2026-12-26T18:22:43.330278+00:00 029812c46ce9 sshd[60]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.30.0.1  user=ana
+2026-12-26T18:22:45.305393+00:00 029812c46ce9 sshd[60]: Failed password for ana from 172.30.0.1 port 45308 ssh2
+2026-12-26T18:22:47.007549+00:00 029812c46ce9 sshd[60]: Received disconnect from 172.30.0.1 port 45308:11: Bye Bye [preauth]
+2026-12-26T18:22:47.007607+00:00 029812c46ce9 sshd[60]: Disconnected from authenticating user ana 172.30.0.1 port 45308 [preauth]
+2026-12-26T18:22:47.098264+00:00 029812c46ce9 sshd[62]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.30.0.1  user=bruno
+2026-12-26T18:22:49.289655+00:00 029812c46ce9 sshd[62]: Failed password for bruno from 172.30.0.1 port 45324 ssh2
+2026-12-26T18:22:50.249682+00:00 029812c46ce9 sshd[62]: Received disconnect from 172.30.0.1 port 45324:11: Bye Bye [preauth]
+2026-12-26T18:22:50.249903+00:00 029812c46ce9 sshd[62]: Disconnected from authenticating user bruno 172.30.0.1 port 45324 [preauth]
+2026-12-26T18:22:50.338192+00:00 029812c46ce9 sshd[64]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.30.0.1  user=diogo
+2026-12-26T18:22:51.943518+00:00 029812c46ce9 sshd[64]: Failed password for diogo from 172.30.0.1 port 54814 ssh2
+2026-12-26T18:22:52.314139+00:00 029812c46ce9 sshd[64]: Received disconnect from 172.30.0.1 port 54814:11: Bye Bye [preauth]
+2026-12-26T18:22:52.314151+00:00 029812c46ce9 sshd[64]: Disconnected from authenticating user diogo 172.30.0.1 port 54814 [preauth]
+2026-12-26T18:22:52.368340+00:00 029812c46ce9 sshd[66]: Invalid user admin from 172.30.0.1 port 54826
+2026-12-26T18:22:52.369961+00:00 029812c46ce9 sshd[66]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-26T18:22:52.370021+00:00 029812c46ce9 sshd[66]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.30.0.1 
+2026-12-26T18:22:54.250333+00:00 029812c46ce9 sshd[66]: Failed password for invalid user admin from 172.30.0.1 port 54826 ssh2
+2026-12-26T18:22:55.216821+00:00 029812c46ce9 sshd[66]: Received disconnect from 172.30.0.1 port 54826:11: Bye Bye [preauth]
+2026-12-26T18:22:55.216832+00:00 029812c46ce9 sshd[66]: Disconnected from invalid user admin 172.30.0.1 port 54826 [preauth]
+2026-12-26T18:22:55.269334+00:00 029812c46ce9 sshd[68]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.30.0.1  user=root
+2026-12-26T18:22:56.893439+00:00 029812c46ce9 sshd[68]: Failed password for root from 172.30.0.1 port 54830 ssh2
+2026-12-26T18:22:57.031729+00:00 029812c46ce9 sshd[68]: Received disconnect from 172.30.0.1 port 54830:11: Bye Bye [preauth]
+2026-12-26T18:22:57.031880+00:00 029812c46ce9 sshd[68]: Disconnected from authenticating user root 172.30.0.1 port 54830 [preauth]
+2026-12-26T18:22:57.113939+00:00 029812c46ce9 sshd[70]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.30.0.1  user=ana
+2026-12-26T18:22:59.344153+00:00 029812c46ce9 sshd[70]: Failed password for ana from 172.30.0.1 port 54834 ssh2
+2026-12-26T18:23:00.792875+00:00 029812c46ce9 sshd[70]: Received disconnect from 172.30.0.1 port 54834:11: Bye Bye [preauth]
+2026-12-26T18:23:00.792888+00:00 029812c46ce9 sshd[70]: Disconnected from authenticating user ana 172.30.0.1 port 54834 [preauth]
+2026-12-26T18:23:00.881529+00:00 029812c46ce9 sshd[72]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.30.0.1  user=bruno
+2026-12-26T18:23:02.856421+00:00 029812c46ce9 sshd[72]: Failed password for bruno from 172.30.0.1 port 43764 ssh2
+2026-12-26T18:23:04.035528+00:00 029812c46ce9 sshd[72]: Received disconnect from 172.30.0.1 port 43764:11: Bye Bye [preauth]
+2026-12-26T18:23:04.035567+00:00 029812c46ce9 sshd[72]: Disconnected from authenticating user bruno 172.30.0.1 port 43764 [preauth]
+2026-12-26T18:23:04.115824+00:00 029812c46ce9 sshd[74]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.30.0.1  user=diogo
+2026-12-26T18:23:05.977612+00:00 029812c46ce9 sshd[74]: Failed password for diogo from 172.30.0.1 port 43768 ssh2
+2026-12-26T18:23:06.097710+00:00 029812c46ce9 sshd[74]: Received disconnect from 172.30.0.1 port 43768:11: Bye Bye [preauth]
+2026-12-26T18:23:06.097922+00:00 029812c46ce9 sshd[74]: Disconnected from authenticating user diogo 172.30.0.1 port 43768 [preauth]
+2026-12-26T18:23:06.156617+00:00 029812c46ce9 sshd[76]: Invalid user admin from 172.30.0.1 port 43774
+2026-12-26T18:23:06.158171+00:00 029812c46ce9 sshd[76]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-26T18:23:06.158374+00:00 029812c46ce9 sshd[76]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.30.0.1 
+2026-12-26T18:23:07.958165+00:00 029812c46ce9 sshd[76]: Failed password for invalid user admin from 172.30.0.1 port 43774 ssh2
+2026-12-26T18:23:09.004099+00:00 029812c46ce9 sshd[76]: Received disconnect from 172.30.0.1 port 43774:11: Bye Bye [preauth]
+2026-12-26T18:23:09.004111+00:00 029812c46ce9 sshd[76]: Disconnected from invalid user admin 172.30.0.1 port 43774 [preauth]
+2026-12-26T18:23:09.064024+00:00 029812c46ce9 sshd[78]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.30.0.1  user=root
+2026-12-26T18:23:11.273588+00:00 029812c46ce9 sshd[78]: Failed password for root from 172.30.0.1 port 40972 ssh2
+2026-12-26T18:23:12.585439+00:00 029812c46ce9 sshd[78]: Connection closed by authenticating user root 172.30.0.1 port 40972 [preauth]

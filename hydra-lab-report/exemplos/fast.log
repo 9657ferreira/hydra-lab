@@ -1,0 +1,4 @@
+01/01/2030-10:00:00.100000  [**] [1:9000001:1] LAB Hydra: User-Agent da ferramenta em pedido HTTP [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 198.51.100.7:50000 -> 192.0.2.10:80
+01/01/2030-10:00:01.100000  [**] [1:9000001:1] LAB Hydra: User-Agent da ferramenta em pedido HTTP [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 198.51.100.7:50001 -> 192.0.2.10:80
+01/01/2030-10:00:02.100000  [**] [1:9000001:1] LAB Hydra: User-Agent da ferramenta em pedido HTTP [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 198.51.100.7:50002 -> 192.0.2.10:80
+01/01/2030-10:00:09.500000  [**] [1:9000002:2] LAB Possivel brute force ao formulario DVWA (>=10 pedidos/60s) [**] [Classification: Attempted User Privilege Gain] [Priority: 1] {TCP} 198.51.100.7:50009 -> 192.0.2.10:80
