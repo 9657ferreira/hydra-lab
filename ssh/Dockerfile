@@ -1,5 +1,5 @@
 # Alvo SSH vulnerável por design: contas locais com palavras-passe fracas.
-# Só para o laboratório. Nunca expor este contentor fora da máquina.
+# Só para o laboratório. Nunca expor este Docker fora da máquina.
 FROM ubuntu:24.04
 
 ENV DEBIAN_FRONTEND=noninteractive
@@ -10,7 +10,7 @@ RUN apt-get update \
 # sshd: diretório de execução e chaves do servidor
 RUN mkdir -p /run/sshd && ssh-keygen -A
 
-# rsyslog dentro de um contentor: sem registo do kernel e sem mudança de utilizador
+# rsyslog dentro de um Docker: sem registo do kernel e sem mudança de utilizador
 RUN sed -i '/imklog/s/^/#/' /etc/rsyslog.conf \
  && sed -i '/^\$PrivDrop/d' /etc/rsyslog.conf
 
@@ -22,7 +22,7 @@ RUN for u in ana bruno carla diogo; do useradd -m -s /bin/bash "$u"; done \
  && echo 'diogo:Hp6Ys3Jd0wK2!m' | chpasswd
 
 COPY lab.conf /etc/ssh/sshd_config.d/lab.conf
-# A configuração Debian/Ubuntu do fail2ban usa o systemd, que não existe no contentor
+# A configuração Debian/Ubuntu do fail2ban usa o systemd, que não existe no Docker
 RUN rm -f /etc/fail2ban/jail.d/defaults-debian.conf
 COPY jail.local /etc/fail2ban/jail.local
 COPY entrypoint.sh /entrypoint.sh

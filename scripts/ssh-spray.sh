@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Cenário 4: password spraying contra o contentor SSH do laboratório.
+# Cenário 4: password spraying contra o Docker SSH do laboratório.
 # Poucas palavras-passe comuns contra muitos utilizadores (-u: cada palavra-passe
 # é experimentada em todos os utilizadores antes de passar à seguinte).
 #

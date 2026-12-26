@@ -5,7 +5,7 @@
 # Paragem:     docker compose down
 # fail2ban:    FAIL2BAN=1 docker compose up -d --force-recreate ssh
 #
-# Todos os alvos são contentores locais. A rede "lab" é uma bridge
+# Todos os alvos são Dockers locais. A rede "lab" é uma bridge
 # com nome fixo (br-lab), para o tcpdump e o Suricata a poderem escutar.
 
 name: hydra-lab

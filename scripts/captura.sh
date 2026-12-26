@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Grava o tráfego da rede do laboratório (bridge br-lab) num ficheiro .pcap.
-# Só contém tráfego gerado no laboratório (contentores locais).
+# Só contém tráfego gerado no laboratório (Dockers locais).
 #
 # Uso:  sudo ./scripts/captura.sh c1-low      (Ctrl+C para parar)
 #   ficheiro: capturas/c1-low.pcap

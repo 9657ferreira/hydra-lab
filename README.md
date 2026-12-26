@@ -7,9 +7,9 @@ Este repositório contém tudo o que é preciso para repetir os quatro cenários
 num laboratório isolado: os alvos em Docker, as listas de palavras-passe, os scripts dos
 ataques, as regras de deteção e as capturas de tráfego.
 
-> **Aviso legal.** Os alvos são contentores locais, vulneráveis de propósito. Usar o Hydra
+> **Aviso legal.** Os alvos são Dockers locais, vulneráveis de propósito. Usar o Hydra
 > contra sistemas de terceiros sem autorização é crime (Lei n.º 109/2009, Lei do Cibercrime).
-> Não exponhas estes contentores fora da tua máquina.
+> Não exponhas estes Dockers fora da tua máquina.
 
 ## Conteúdo
 
@@ -45,7 +45,7 @@ docker compose ps
 ```
 
 - **Porta 80 ocupada?** Vê o que a usa com `sudo ss -ltnp | grep ':80 '`. Se for o nginx, pára-o com `sudo systemctl stop nginx`.
-- **Já tens um contentor `dvwa` antigo?** Apaga-o antes com `docker rm -f dvwa`.
+- **Já tens um Docker `dvwa` antigo?** Apaga-o antes com `docker rm -f dvwa`.
 
 Primeira utilização da DVWA:
 1. Abre http://localhost/setup.php e clica em **Create / Reset Database**.
@@ -97,5 +97,5 @@ Depois do ataque:
 ## Limpeza
 
 ```bash
-docker compose down        # pára e remove os contentores e a rede
+docker compose down        # pára e remove os Dockers e a rede
 ```
