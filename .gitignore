@@ -1,0 +1,2 @@
+# Ficheiro de retoma que o Hydra grava quando um ataque não termina
+hydra.restore

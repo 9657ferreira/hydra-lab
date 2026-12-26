@@ -1,0 +1,43 @@
+# Laboratorio de brute force com o Hydra
+# Segurança de Software - TP1 - António Ferreira n.º 35606
+#
+# Arranque:    docker compose up -d --build
+# Paragem:     docker compose down
+# fail2ban:    FAIL2BAN=1 docker compose up -d --force-recreate ssh
+#
+# Todos os alvos são contentores locais. A rede "lab" é uma bridge
+# com nome fixo (br-lab), para o tcpdump e o Suricata a poderem escutar.
+
+name: hydra-lab
+
+services:
+  dvwa:
+    image: vulnerables/web-dvwa
+    container_name: dvwa
+    ports:
+      - "80:80"            # http://localhost
+    networks:
+      lab:
+        ipv4_address: 172.30.0.10
+
+  ssh:
+    build: ./ssh
+    container_name: ssh-alvo
+    cap_add:
+      - NET_ADMIN          # necessário para o fail2ban criar regras iptables
+    environment:
+      FAIL2BAN: "${FAIL2BAN:-0}"   # 0 = sem defesa, 1 = fail2ban ativo
+    ports:
+      - "2222:22"          # ssh -p 2222 utilizador@127.0.0.1
+    networks:
+      lab:
+        ipv4_address: 172.30.0.11
+
+networks:
+  lab:
+    driver: bridge
+    driver_opts:
+      com.docker.network.bridge.name: br-lab
+    ipam:
+      config:
+        - subnet: 172.30.0.0/24

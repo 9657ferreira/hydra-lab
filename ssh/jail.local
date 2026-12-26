@@ -1,0 +1,12 @@
+# fail2ban: bloqueia o endereço de origem após 5 falhas em 10 minutos
+[DEFAULT]
+bantime  = 10m
+findtime = 10m
+maxretry = 5
+banaction = iptables-multiport
+
+[sshd]
+enabled  = true
+port     = ssh
+backend  = auto
+logpath  = /var/log/auth.log
