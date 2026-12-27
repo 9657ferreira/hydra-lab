@@ -1,0 +1,26 @@
+[lab] ERRO ao preparar: resposta 'preparado
+' (HTTP 200)
+== Versão do PHP e módulos PDO no Docker
+PHP 7.0.30-0+deb9u1 (cli) (built: Jun 14 2018 13:50:25) ( NTS )
+mysqli
+mysqlnd
+PDO
+pdo_mysql
+pdo_pgsql
+== Últimas linhas do registo de erros do Apache
+[Sat Dec 26 18:13:06.119242 2026] [:error] [pid 310] [client 172.30.0.1:47144] PHP Notice:  Undefined index: user_token in /var/www/html/vulnerabilities/brute/source/high.php on line 5
+[Sat Dec 26 18:13:06.121587 2026] [:error] [pid 311] [client 172.30.0.1:47146] PHP Notice:  Undefined index: user_token in /var/www/html/vulnerabilities/brute/source/high.php on line 5
+[Sat Dec 26 18:13:06.127362 2026] [:error] [pid 324] [client 172.30.0.1:47158] PHP Notice:  Undefined index: user_token in /var/www/html/vulnerabilities/brute/source/high.php on line 5
+[Sat Dec 26 18:13:06.129622 2026] [:error] [pid 325] [client 172.30.0.1:47164] PHP Notice:  Undefined index: user_token in /var/www/html/vulnerabilities/brute/source/high.php on line 5
+[Sun Dec 27 01:18:20.922346 2026] [:error] [pid 325] [client 172.30.0.1:41212] PHP Warning:  Unknown: failed to open stream: Permission denied in Unknown on line 0
+[Sun Dec 27 01:18:20.922388 2026] [:error] [pid 325] [client 172.30.0.1:41212] PHP Fatal error:  Unknown: Failed opening required '/var/www/html/lab-defesa/teste-login.php' (include_path='.:/usr/share/php') in Unknown on line 0
+[Sun Dec 27 01:18:20.931772 2026] [:error] [pid 309] [client 172.30.0.1:41220] PHP Warning:  Unknown: failed to open stream: Permission denied in Unknown on line 0
+[Sun Dec 27 01:18:20.931804 2026] [:error] [pid 309] [client 172.30.0.1:41220] PHP Fatal error:  Unknown: Failed opening required '/var/www/html/lab-defesa/teste-login.php' (include_path='.:/usr/share/php') in Unknown on line 0
+[Sun Dec 27 01:24:06.932096 2026] [:error] [pid 324] [client 172.30.0.1:47902] PHP Warning:  Unknown: failed to open stream: Permission denied in Unknown on line 0
+[Sun Dec 27 01:24:06.932202 2026] [:error] [pid 324] [client 172.30.0.1:47902] PHP Fatal error:  Unknown: Failed opening required '/var/www/html/lab-defesa/teste-login.php' (include_path='.:/usr/share/php') in Unknown on line 0
+[Sun Dec 27 01:24:07.292916 2026] [:error] [pid 326] [client 172.30.0.1:47916] PHP Warning:  Unknown: failed to open stream: Permission denied in Unknown on line 0
+[Sun Dec 27 01:24:07.292945 2026] [:error] [pid 326] [client 172.30.0.1:47916] PHP Fatal error:  Unknown: Failed opening required '/var/www/html/lab-defesa/teste-login.php' (include_path='.:/usr/share/php') in Unknown on line 0
+[Sun Dec 27 12:57:25.358222 2026] [core:warn] [pid 300] AH00098: pid file /var/run/apache2/apache2.pid overwritten -- Unclean shutdown of previous Apache run?
+[Sun Dec 27 12:57:25.362387 2026] [mpm_prefork:notice] [pid 300] AH00163: Apache/2.4.25 (Debian) configured -- resuming normal operations
+[Sun Dec 27 12:57:25.362449 2026] [core:notice] [pid 300] AH00094: Command line: '/usr/sbin/apache2'
+172.30.0.1 - - [27/Dec/2026:13:01:29 +0000] "POST /lab-defesa/teste-login.php HTTP/1.1" 200 159 "-" "curl/8.18.0"

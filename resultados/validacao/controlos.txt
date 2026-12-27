@@ -1,0 +1,18 @@
+== 2026-12-27T13:17:17.581321+00:00 | controlos negativos
+Alertas Suricata durante legit-dvwa: 0
+Alertas Suricata durante legit-ssh: 0
+Estado do fail2ban no fim de legit-ssh:
+Status for the jail: sshd
+|- Filter
+|  |- Currently failed:	1
+|  |- Total failed:	1
+|  `- File list:	/var/log/auth.log
+`- Actions
+   |- Currently banned:	0
+   |- Total banned:	0
+   `- Banned IP list:	
+auth.log: Failed password: 1  Accepted: 3
+Janelas:
+ensaio,execucao,inicio,fim
+legit-dvwa,1,2026-12-27T13:15:21.237620+00:00,2026-12-27T13:15:59.445714+00:00
+legit-ssh,1,2026-12-27T13:16:18.182025+00:00,2026-12-27T13:17:06.499937+00:00

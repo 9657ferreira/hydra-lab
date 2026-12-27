@@ -1,0 +1,11 @@
+condicao,repeticao,tempo_s,respostas_validas
+mesma_sessao,1,4.025,1
+sessoes_distintas,1,2.022,1
+sessoes_distintas,2,2.018,1
+mesma_sessao,2,4.023,1
+mesma_sessao,3,4.028,1
+sessoes_distintas,3,2.017,1
+sessoes_distintas,4,2.016,1
+mesma_sessao,4,4.022,1
+mesma_sessao,5,4.021,1
+sessoes_distintas,5,2.017,1

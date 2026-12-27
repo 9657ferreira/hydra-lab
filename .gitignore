@@ -6,3 +6,8 @@ hydra-lab-report/dados/
 hydra-lab-report/saida-*/
 hydra-lab-report/cenarios-lab.json
 __pycache__/
+
+# Capturas de validação com o PHPSESSID por mascarar (só locais)
+capturas/c1-contagens.pcap
+capturas/c4b-syn.pcap
+resultados/validacao/contagens-c1-hydra.txt

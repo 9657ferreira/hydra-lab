@@ -1,0 +1,43 @@
+== Ficheiro: capturas/c1-low.pcap
+== Data da verificação: 2026-12-27T13:00:36Z
+== SHA-256
+de16b4c072f4e1b4908f51a81836112b8cc922ddc3be0a5465d4409876ab51cd  capturas/c1-low.pcap
+== Leitura completa (erros do tcpdump):
+RESULTADO: lido até ao fim, sem erros
+== capinfos
+File name:           capturas/c1-low.pcap
+File type:           Wireshark/tcpdump/... - pcap
+File encapsulation:  Ethernet
+File timestamp precision:  microseconds (6)
+Packet size limit:   file hdr: 262144 bytes
+Number of packets:   1747
+File size:           877 kB
+Data size:           849 kB
+Capture duration:    33.231794 seconds
+Earliest packet time: 2026-12-27 12:59:00.689018
+Latest packet time:   2026-12-27 12:59:33.920812
+Data byte rate:      25 kBps
+Data bit rate:       204 kbps
+Average packet size: 486.23 bytes
+Average packet rate: 52 packets/s
+SHA256:              de16b4c072f4e1b4908f51a81836112b8cc922ddc3be0a5465d4409876ab51cd
+SHA1:                c9e8095ee8936fb13340fcda451851bdc45326e8
+Strict time order:   True
+Number of interfaces in file: 1
+Interface #0 info:
+                     Encapsulation = Ethernet (1 - ether)
+                     Capture length = 262144
+                     Time precision = microseconds (6)
+                     Time ticks per second = 1000000
+                     Number of stat entries = 0
+                     Number of packets = 1747
+== Pacotes: 1747
+== Primeiro pacote: 2026-12-27 12:59:00.689018
+== Último pacote:   2026-12-27 12:59:33.920812
+== Pacotes fora de 172.30.0.0/24: 3
+== Pares origem > destino (IPv4, sem portas), por número de pacotes:
+    950 172.30.0.1 > 172.30.0.10
+    794 172.30.0.10 > 172.30.0.1
+      2 172.30.0.1 > 224.0.0.251
+== Protocolos não IPv4 (ARP, IPv6):
+      1 IP6

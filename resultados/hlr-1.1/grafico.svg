@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="388" font-family="sans-serif" font-size="12">
+<text x="102" y="46" text-anchor="end">c1</text>
+<rect x="110.0" y="30" width="141.2" height="26" fill="#4e79a7"><title>http_auth_attempt: 380</title></rect>
+<rect x="251.2" y="30" width="144.9" height="26" fill="#a0cbe8"><title>http_request: 390</title></rect>
+<rect x="396.1" y="30" width="286.5" height="26" fill="#e15759"><title>ids_alert: 771</title></rect>
+<text x="686.6" y="46">1541</text>
+<text x="102" y="82" text-anchor="end">c2</text>
+<rect x="110.0" y="66" width="142.7" height="26" fill="#4e79a7"><title>http_auth_attempt: 384</title></rect>
+<rect x="252.7" y="66" width="144.9" height="26" fill="#a0cbe8"><title>http_request: 390</title></rect>
+<rect x="397.6" y="66" width="292.4" height="26" fill="#e15759"><title>ids_alert: 787</title></rect>
+<text x="694.0" y="82">1561</text>
+<text x="102" y="118" text-anchor="end">c3</text>
+<rect x="110.0" y="102" width="7.4" height="26" fill="#4e79a7"><title>http_auth_attempt: 20</title></rect>
+<rect x="117.4" y="102" width="14.9" height="26" fill="#a0cbe8"><title>http_request: 40</title></rect>
+<rect x="132.3" y="102" width="22.3" height="26" fill="#e15759"><title>ids_alert: 60</title></rect>
+<text x="158.6" y="118">120</text>
+<text x="102" y="154" text-anchor="end">c4a</text>
+<rect x="110.0" y="138" width="3.0" height="26" fill="#e15759"><title>ids_alert: 8</title></rect>
+<rect x="113.0" y="138" width="1.9" height="26" fill="#59a14f"><title>ssh_accepted: 5</title></rect>
+<rect x="114.8" y="138" width="48.3" height="26" fill="#f28e2b"><title>ssh_failed: 130</title></rect>
+<rect x="163.1" y="138" width="9.3" height="26" fill="#ffbe7d"><title>ssh_invalid_user: 25</title></rect>
+<text x="176.4" y="154">168</text>
+<text x="102" y="190" text-anchor="end">c4b</text>
+<rect x="110.0" y="174" width="1.9" height="26" fill="#9c755f"><title>f2b_ban: 5</title></rect>
+<rect x="111.9" y="174" width="11.1" height="26" fill="#b07aa1"><title>f2b_found: 30</title></rect>
+<rect x="123.0" y="174" width="1.5" height="26" fill="#e15759"><title>ids_alert: 4</title></rect>
+<rect x="124.5" y="174" width="9.3" height="26" fill="#f28e2b"><title>ssh_failed: 25</title></rect>
+<rect x="133.8" y="174" width="1.9" height="26" fill="#ffbe7d"><title>ssh_invalid_user: 5</title></rect>
+<text x="139.6" y="190">69</text>
+<text x="102" y="226" text-anchor="end">legit-dvwa</text>
+<rect x="110.0" y="210" width="0.7" height="26" fill="#4e79a7"><title>http_auth_attempt: 2</title></rect>
+<rect x="110.7" y="210" width="1.1" height="26" fill="#a0cbe8"><title>http_request: 3</title></rect>
+<text x="115.9" y="226">5</text>
+<text x="102" y="262" text-anchor="end">legit-ssh</text>
+<rect x="110.0" y="246" width="0.4" height="26" fill="#b07aa1"><title>f2b_found: 1</title></rect>
+<rect x="110.4" y="246" width="1.1" height="26" fill="#59a14f"><title>ssh_accepted: 3</title></rect>
+<rect x="111.5" y="246" width="0.4" height="26" fill="#f28e2b"><title>ssh_failed: 1</title></rect>
+<text x="115.9" y="262">5</text>
+<text x="102" y="298" text-anchor="end">sem-cenario</text>
+<rect x="110.0" y="282" width="269.4" height="26" fill="#4e79a7"><title>http_auth_attempt: 725</title></rect>
+<rect x="379.4" y="282" width="263.1" height="26" fill="#a0cbe8"><title>http_request: 708</title></rect>
+<text x="646.4" y="298">1433</text>
+<rect x="110" y="328" width="12" height="12" fill="#9c755f"/><text x="126" y="338">f2b_ban</text>
+<rect x="260" y="328" width="12" height="12" fill="#b07aa1"/><text x="276" y="338">f2b_found</text>
+<rect x="410" y="328" width="12" height="12" fill="#4e79a7"/><text x="426" y="338">http_auth_attempt</text>
+<rect x="560" y="328" width="12" height="12" fill="#a0cbe8"/><text x="576" y="338">http_request</text>
+<rect x="110" y="348" width="12" height="12" fill="#e15759"/><text x="126" y="358">ids_alert</text>
+<rect x="260" y="348" width="12" height="12" fill="#59a14f"/><text x="276" y="358">ssh_accepted</text>
+<rect x="410" y="348" width="12" height="12" fill="#f28e2b"/><text x="426" y="358">ssh_failed</text>
+<rect x="560" y="348" width="12" height="12" fill="#ffbe7d"/><text x="576" y="358">ssh_invalid_user</text>
+</svg>

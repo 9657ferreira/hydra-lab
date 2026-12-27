@@ -6,4 +6,4 @@ exporta os resultados em CSV, JSON e HTML. Não comunica com nenhum sistema
 externo e não tem funcionalidades ofensivas.
 """
 
-__version__ = "1.0.0"
+__version__ = "1.1.0"

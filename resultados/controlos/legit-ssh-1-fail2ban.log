@@ -1,0 +1,17 @@
+2026-12-27 13:16:10,258 fail2ban.server         [19]: INFO    --------------------------------------------------
+2026-12-27 13:16:10,258 fail2ban.server         [19]: INFO    Starting Fail2ban v1.0.2
+2026-12-27 13:16:10,259 fail2ban.server         [19]: INFO    Daemon started
+2026-12-27 13:16:10,260 fail2ban.observer       [19]: INFO    Observer start...
+2026-12-27 13:16:10,296 fail2ban.database       [19]: INFO    Connected to fail2ban persistent database '/var/lib/fail2ban/fail2ban.sqlite3'
+2026-12-27 13:16:10,297 fail2ban.database       [19]: WARNING New database created. Version '4'
+2026-12-27 13:16:10,297 fail2ban.jail           [19]: INFO    Creating new jail 'sshd'
+2026-12-27 13:16:10,359 fail2ban.jail           [19]: INFO    Jail 'sshd' uses poller {}
+2026-12-27 13:16:10,359 fail2ban.jail           [19]: INFO    Initiated 'polling' backend
+2026-12-27 13:16:10,359 fail2ban.filter         [19]: INFO      maxLines: 1
+2026-12-27 13:16:10,365 fail2ban.filter         [19]: INFO      maxRetry: 5
+2026-12-27 13:16:10,365 fail2ban.filter         [19]: INFO      findtime: 600
+2026-12-27 13:16:10,365 fail2ban.actions        [19]: INFO      banTime: 600
+2026-12-27 13:16:10,365 fail2ban.filter         [19]: INFO      encoding: UTF-8
+2026-12-27 13:16:10,365 fail2ban.filter         [19]: INFO    Added logfile: '/var/log/auth.log' (pos = 0, hash = adfee2cd49a6723eb99bb40f27ab635bd0b98da1)
+2026-12-27 13:16:10,366 fail2ban.jail           [19]: INFO    Jail 'sshd' started
+2026-12-27 13:16:20,476 fail2ban.filter         [19]: INFO    [sshd] Found 172.30.0.1 - 2026-12-27 13:16:20

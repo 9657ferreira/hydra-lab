@@ -1,0 +1,36 @@
+== Data: 2026-12-27T00:57:08.703530+00:00
+== Interface NAT: enp0s3 (10.0.2.15)
+== 1. Portas publicadas pelo Docker
+ssh-alvo: 127.0.0.1:2222->22/tcp
+dvwa: 127.0.0.1:80->80/tcp
+== Sockets TCP em escuta (ss -ltnp)
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess                                   
+LISTEN 0      4096       127.0.0.1:80         0.0.0.0:*    users:(("docker-proxy",pid=31542,fd=7))  
+LISTEN 0      4096       127.0.0.1:2222       0.0.0.0:*    users:(("docker-proxy",pid=41830,fd=7))  
+== 2. Pedido HTTP ao mesmo caminho (/vulnerabilities/brute/)
+  http://127.0.0.1/vulnerabilities/brute/ -> código HTTP: 302 | saída do curl: 0 | erro: nenhum
+  http://10.0.2.15/vulnerabilities/brute/ -> código HTTP: 000 | saída do curl: 7 | erro: curl: (7) Failed to connect to 10.0.2.15 port 80 after 0 ms: Could not connect to server
+  (sem sessão, a DVWA responde 302 para login.php; o que importa é haver ou não resposta HTTP)
+== 3. SSH (porta 2222)
+  127.0.0.1:2222 -> saída: 0 | resposta: SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.2
+  10.0.2.15:2222 -> saída: 1 | resposta: bash: connect: Connection refusedbash: line 1: /dev/tcp/10.0.2.15/2222: Connection refused
+== 4. Pacotes trocados com 10.0.2.15 durante os pedidos (interface lo)
+00:57:10.848636 IP 10.0.2.15.55920 > 10.0.2.15.80: Flags [S], seq 1792859167, win 65495, options [mss 65495,sackOK,TS val 2740871652 ecr 0,nop,wscale 10], length 0
+00:57:10.848644 IP 10.0.2.15.80 > 10.0.2.15.55920: Flags [R.], seq 0, ack 1792859168, win 0, length 0
+00:57:10.855712 IP 10.0.2.15.55934 > 10.0.2.15.80: Flags [S], seq 4076401284, win 65495, options [mss 65495,sackOK,TS val 1705545376 ecr 0,nop,wscale 10], length 0
+00:57:10.855720 IP 10.0.2.15.80 > 10.0.2.15.55934: Flags [R.], seq 0, ack 4076401285, win 0, length 0
+00:57:10.899267 IP 10.0.2.15.49866 > 10.0.2.15.2222: Flags [S], seq 3720526472, win 65495, options [mss 65495,sackOK,TS val 1583485571 ecr 0,nop,wscale 10], length 0
+00:57:10.899276 IP 10.0.2.15.2222 > 10.0.2.15.49866: Flags [R.], seq 0, ack 3720526473, win 0, length 0
+  (a VM entrega a si própria os pedidos ao seu endereço pela interface lo; SYN seguido de RST = porta sem serviço)
+== Regras de encaminhamento do Docker (DNAT) para as portas publicadas
+-A DOCKER -d 127.0.0.1/32 ! -i br-lab -p tcp -m tcp --dport 80 -j DNAT --to-destination 172.30.0.10:80
+-A DOCKER -d 127.0.0.1/32 ! -i br-lab -p tcp -m tcp --dport 2222 -j DNAT --to-destination 172.30.0.11:22
+== 5. Rede do laboratório
+sub-rede=172.30.0.0/24 gateway=172.30.0.1 interna=false
+ssh-alvo 172.30.0.11/24
+dvwa 172.30.0.10/24
+
+  dvwa ligado às redes: hydra-lab_lab 
+  ssh-alvo ligado às redes: hydra-lab_lab 
+== Rota por omissão da VM
+default via 10.0.2.2 dev enp0s3 proto dhcp src 10.0.2.15 metric 100 

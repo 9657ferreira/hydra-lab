@@ -1,0 +1,5 @@
+== 2026-12-27T01:15:09.877134+00:00 | N=5 por condição | dois pedidos simultâneos com palavra-passe errada (Medium)
+condicao               n    media  mediana       dp      min      max
+mesma_sessao           5    4.024    4.023    0.003    4.021    4.028
+sessoes_distintas      5    2.018    2.017    0.002    2.016    2.022
+Respostas sem a mensagem de erro do Medium: 0 (deve ser 0)

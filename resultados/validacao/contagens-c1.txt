@@ -1,0 +1,11 @@
+== Janela: 2026-12-27T01:22:02.822474+00:00 -> 2026-12-27T01:22:07.138502+00:00
+Tentativas anunciadas ([ATTEMPT]): 78
+Resultado do Hydra: [80][http-get-form] host: 127.0.0.1   misc: /vulnerabilities/brute/:username=^USER^&password=^PASS^&Login=Login:H=Cookie\: PHPSESSID=<anonimizado>; security=low:F=Username and/or password incorrect.   login: admin   password: <omitida>
+Pedidos enviados com password= (captura): 75
+Pedidos enviados sem password= (captura): 78
+Respostas HTTP (captura): 153
+Respostas por código:     153 200 
+Ligações TCP abertas (SYN): 154
+Pedidos registados pelo Apache com password=: 75
+Pedidos registados pelo Apache sem password=: 78
+Palavras-passe repetidas nos pedidos (captura): 0

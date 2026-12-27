@@ -1,0 +1,10 @@
+nginx version: nginx/1.31.11
+imagem: nginx@sha256:25a0ee122bb000ec1286aa01f6dd34c8e01fb1a2c730e723398c513093cdc2c8
+== 2026-12-27T13:05:47.720197+00:00 | rate=5r/m burst=3 nodelay
+N1 200: 4
+N1 429: 6
+N2 200: 6
+N3 200: 3
+N4 200: 1
+== Registo de erros do nginx (pedidos limitados)
+linhas "limiting requests": 6

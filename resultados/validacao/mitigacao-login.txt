@@ -1,0 +1,27 @@
+== 2026-12-27T13:23:42.806322+00:00 | login-seguro.php (Revisão 1.2, SHA-256 07038a4b4a231920) no Docker dvwa (MAX_FALHAS=5, BLOQUEIO_MIN=15)
+teste  pedido  utilizador  palavra_passe  resposta  tempo_s   codigo_http
+T1     1       teste1      certa          ACEITE    0.104239  200
+T2     1       teste1      errada         RECUSADO  1.052392  200
+T2     2       teste1      errada         RECUSADO  2.061166  200
+T2     3       teste1      errada         RECUSADO  4.050447  200
+T2     4       teste1      errada         RECUSADO  8.053700  200
+T2     5       teste1      errada         RECUSADO  8.050380  200
+T3     1       teste1      certa          RECUSADO  0.002569  200
+T4     1       teste2      certa          ACEITE    0.098525  200
+T5     1       naoexiste   errada         RECUSADO  1.089838  200
+T5     2       naoexiste   errada         RECUSADO  2.050937  200
+T5     3       naoexiste   errada         RECUSADO  4.051226  200
+T6     1       teste1      certa          ACEITE    0.102382  200
+T6 estado do contador: {"failed_login":"0","last_failed":"2026-12-27 13:07:34"}
+T7 contador após 8 pedidos paralelos: {"failed_login":"5","last_failed":"2026-12-27 13:23:34"}
+T7 respostas (pedido,resposta,tempo_s,codigo_http):
+  1,RECUSADO,4.134344,200
+  2,RECUSADO,2.095126,200
+  3,RECUSADO,0.205018,200
+  4,RECUSADO,0.204163,200
+  5,RECUSADO,8.211994,200
+  6,RECUSADO,0.205715,200
+  7,RECUSADO,1.054498,200
+  8,RECUSADO,8.174413,200
+T7 códigos HTTP:       1 200 
+T7 erros PHP/MySQL no registo do Apache durante o teste: 0

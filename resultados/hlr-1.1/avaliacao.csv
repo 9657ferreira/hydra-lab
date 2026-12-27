@@ -1,0 +1,8 @@
+janela,rotulo,tecnica,indicadores,atividade_suspeita,ritmo_elevado_de_tentativas,padrao_password_spraying
+c2,ataque,brute_force,alerta_ids;credenciais_expostas_no_url;ritmo_elevado_de_tentativas;user_agent_de_ferramenta,1,1,0
+c1,ataque,brute_force,alerta_ids;credenciais_expostas_no_url;ritmo_elevado_de_tentativas;user_agent_de_ferramenta,1,1,0
+c3,ataque,brute_force,alerta_ids;credenciais_expostas_no_url;ritmo_elevado_de_tentativas;user_agent_de_ferramenta,1,1,0
+c4a,ataque,spraying,alerta_ids;padrao_password_spraying;ritmo_elevado_de_tentativas;sucesso_apos_falhas,1,1,1
+c4b,ataque,spraying,alerta_ids;endereco_bloqueado;padrao_password_spraying,1,0,1
+legit-dvwa,legitimo,,credenciais_expostas_no_url,0,0,0
+legit-ssh,legitimo,,,0,0,0

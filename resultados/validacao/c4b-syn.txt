@@ -1,0 +1,40 @@
+== Janela: 2026-12-27T01:16:04.393268+00:00 -> 2026-12-27T01:16:34.884793+00:00
+Tentativas anunciadas pelo Hydra ([ATTEMPT]): 6
+SYN para a porta 22 (todos, inclui retransmissões): 32
+Ligações distintas (porta de origem diferente): 21
+SYN-ACK do servidor (ligações aceites): 6
+RST do servidor: 0
+ICMP port-unreachable (REJECT do fail2ban): 20
+auth.log: Failed password: 5  Accepted: 0
+Alertas 9000003 nesta execução: 1 (0 se o Suricata não estava a correr)
+== Estado do fail2ban
+Status for the jail: sshd
+|- Filter
+|  |- Currently failed:	1
+|  |- Total failed:	6
+|  `- File list:	/var/log/auth.log
+`- Actions
+   |- Currently banned:	1
+   |- Total banned:	1
+   `- Banned IP list:	172.30.0.1
+== SYN por segundo (mostra as rajadas de reconexão)
+      2 01:16:04
+      1 01:16:08
+      1 01:16:11
+      1 01:16:15
+      1 01:16:17
+      3 01:16:20
+      1 01:16:21
+      1 01:16:22
+      2 01:16:23
+      2 01:16:24
+      2 01:16:25
+      1 01:16:26
+      1 01:16:27
+      3 01:16:28
+      2 01:16:29
+      1 01:16:30
+      1 01:16:31
+      3 01:16:32
+      2 01:16:33
+      1 01:16:34

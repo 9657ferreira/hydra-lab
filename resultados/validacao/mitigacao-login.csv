@@ -1,0 +1,13 @@
+teste,pedido,utilizador,palavra_passe,resposta,tempo_s,codigo_http
+T1,1,teste1,certa,ACEITE,0.104239,200
+T2,1,teste1,errada,RECUSADO,1.052392,200
+T2,2,teste1,errada,RECUSADO,2.061166,200
+T2,3,teste1,errada,RECUSADO,4.050447,200
+T2,4,teste1,errada,RECUSADO,8.053700,200
+T2,5,teste1,errada,RECUSADO,8.050380,200
+T3,1,teste1,certa,RECUSADO,0.002569,200
+T4,1,teste2,certa,ACEITE,0.098525,200
+T5,1,naoexiste,errada,RECUSADO,1.089838,200
+T5,2,naoexiste,errada,RECUSADO,2.050937,200
+T5,3,naoexiste,errada,RECUSADO,4.051226,200
+T6,1,teste1,certa,ACEITE,0.102382,200
