@@ -103,6 +103,10 @@ Resultados da primeira execução (detalhe em `resultados/resultados.csv`; as ci
 
 Para repor o fail2ban sem bloqueios: `docker compose up -d --force-recreate ssh` (fica com `FAIL2BAN=0`).
 
+## Vídeo da demonstração
+
+O vídeo da demonstração está em [`video/demonstracao.mp4`](video/demonstracao.mp4).
+
 ## Perspetiva defensiva
 
 Em três terminais, durante um ensaio:
