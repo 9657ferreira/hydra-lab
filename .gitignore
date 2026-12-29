@@ -10,4 +10,5 @@ __pycache__/
 # Capturas de validação com o PHPSESSID por mascarar (só locais)
 capturas/c1-contagens.pcap
 capturas/c4b-syn.pcap
+capturas/video.pcap
 resultados/validacao/contagens-c1-hydra.txt
